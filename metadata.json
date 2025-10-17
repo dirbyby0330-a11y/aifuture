@@ -1,0 +1,6 @@
+
+{
+  "name": "HTML 테이블 빌더",
+  "description": "중학생들이 드래그 앤 드롭을 통해 정형 데이터를 비정형 데이터(HTML)로 변환하는 원리를 쉽게 학습할 수 있는 교육용 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}
